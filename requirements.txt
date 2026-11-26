@@ -1,0 +1,4 @@
+aiohttp>=3.10
+numpy>=2.0
+pyserial>=3.5
+sounddevice>=0.5

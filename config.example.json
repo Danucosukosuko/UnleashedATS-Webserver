@@ -1,0 +1,11 @@
+{
+  "server_name": "My ATS-Mini",
+  "http_host": "0.0.0.0",
+  "http_port": 8073,
+  "serial_port": "auto",
+  "audio_device": null,
+  "audio_rate": 24000,
+  "audio_channels": 1,
+  "control_password": "",
+  "recordings_dir": "recordings"
+}

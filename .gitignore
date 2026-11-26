@@ -1,0 +1,4 @@
+config.json
+recordings/
+__pycache__/
+.venv/
